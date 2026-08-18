@@ -1,0 +1,9 @@
+I have worked on a Truckverse quotation application.
+
+The frontend uses Next.js, React, TypeScript, Tailwind CSS and MUI DataGrid.
+
+The backend uses Python, FastAPI, SQLAlchemy, PostgreSQL and Alembic.
+
+I have also worked with Redux Toolkit for managing application state.
+
+I am interested in building AI applications and personal chatbots.

@@ -1,0 +1,11 @@
+My name is Ali.
+
+I am a software developer.
+
+I am interested in web development and artificial intelligence.
+
+I like learning programming concepts from simple explanations.
+
+I work with technologies such as JavaScript, TypeScript, React, Next.js and Python.
+
+I am currently learning more about AI, RAG and chatbots.

@@ -1,0 +1,18 @@
+My technical skills include:
+
+JavaScript
+TypeScript
+React
+Next.js
+Node.js
+Python
+FastAPI
+SQL
+PostgreSQL
+Redux Toolkit
+Tailwind CSS
+Git
+GitHub
+REST APIs
+Artificial Intelligence
+RAG
